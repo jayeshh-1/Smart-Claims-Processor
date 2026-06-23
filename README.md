@@ -5,9 +5,6 @@
 ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688.svg)
 ![React](https://img.shields.io/badge/UI-React%20%2B%20MUI-61DAFB.svg)
 
-> **Learn AI/ML interactively at [AI-ML Companion](https://aimlcompanion.ai/)** - Guided walkthroughs, architecture decisions, hands-on challenges, and narrated overviews for every project.
-
-> **Explore the blog for this project [Blog Link](https://aimlcompanion.ai/module/aiAgents/smartClaimsProcessor)**
 
 # Smart Claims Processor
 
